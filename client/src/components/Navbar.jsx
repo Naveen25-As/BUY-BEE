@@ -32,13 +32,13 @@ export default function Navbar({ onSearch }) {
         </nav>
 
         <form onSubmit={handleSearch} className="order-3 flex min-w-[220px] flex-1 md:order-none">
-          <input
-            name="q"
-            type="search"
-            placeholder="Search products, brands..."
-            aria-label="Search products"
-            className="w-full rounded-l-lg border-0 px-3 py-2 text-sm text-slate-900 outline-none"
-          />
+         <input
+  name="q"
+  type="search"
+  placeholder="Search products, brands..."
+  aria-label="Search products"
+  className="w-full rounded-l-lg border-0 bg-amber-50 px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 outline-none focus:bg-white"
+/>
           <button type="submit" className="rounded-r-lg bg-bee-gold px-4 text-sm font-semibold text-white">
             Search
           </button>
