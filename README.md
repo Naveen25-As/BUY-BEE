@@ -1,79 +1,112 @@
-🛒 BUY-BEE
-Full-Stack E-Commerce Platform
-A modern e-commerce platform for technology products featuring product discovery, secure authentication, shopping cart, wishlist, order management, and a comprehensive administrative dashboard.
+# 🛒 BUY-BEE — Full-Stack E-Commerce Platform
 
-Built with React, Node.js, Express.js, and Supabase PostgreSQL.
 <p align="center">
   <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/Express.js-API-000000?style=for-the-badge&logo=express&logoColor=white" />
   <img src="https://img.shields.io/badge/Supabase-PostgreSQL-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-</p>🌐 Live Deployment
+  <img src="https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-Build-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+</p>
+
+<p align="center">
+  A modern, full-stack e-commerce platform designed to deliver a seamless online shopping experience for technology products.
+</p>
+
 <p align="center">
   <a href="https://buy-bee-bice.vercel.app">
-    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_BUY--BEE-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit BUY-BEE live application" />
+    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Visit_BUY--BEE-16A34A?style=for-the-badge" />
   </a>
   <a href="https://buy-bee-1.onrender.com/api/health">
-    <img src="https://img.shields.io/badge/API-Health_Check-2563EB?style=for-the-badge&logo=postman&logoColor=white" alt="Check backend API health" />
+    <img src="https://img.shields.io/badge/API-Health_Check-2563EB?style=for-the-badge" />
   </a>
   <a href="https://github.com/Naveen25-As/BUY-BEE">
-    <img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View source code on GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" />
   </a>
-</p>Component	Link	Hosting
-Frontend Application	Visit BUY-BEE	Vercel
-Backend REST API	Open API	Render
-API Health Check	Check API Status	Render
-Database	Supabase	Supabase PostgreSQL
-Deployment Architecture
-        BUY-BEE
-           |
-    React Frontend
-           |
-         Vercel
-           |
-    Express REST API
-           |
-         Render
-           |
-  Supabase PostgreSQL
-Deployment Stack: Vercel · Render · Supabase
-Note: The backend may take a short time to respond after periods of inactivity, depending on the hosting plan.
+</p>
 
-📌 Overview
-BUY-BEE is a full-stack e-commerce application designed to provide a seamless online shopping experience for technology products.
+---
 
-The platform supports two primary user roles:
-- Customers – Browse products, manage carts and wishlists, place orders, track purchases, and manage their profiles.
-- Administrators – Manage products, categories, inventory, orders, users, coupons, and customer reviews through an admin dashboard.
-The application follows a client-server architecture with a React frontend, Express REST API, and Supabase PostgreSQL database.
-✨ Features
-👤 Customer Experience
-Feature	Description
-Authentication	User registration, login, logout, and JWT authentication
-Password Management	Forgot password, reset password, and change password
-Product Discovery	Search, filter, sort, and paginate products
-Product Details	Images, specifications, related products, and reviews
-Shopping Cart	Add products, update quantities, and manage cart items
-Wishlist	Save favorite products and move items to the cart
-Checkout	Multi-step checkout with address and order summary
-Coupons	Validate and apply discount coupons
-Orders	View order history, details, and tracking timeline
-Order Cancellation	Cancel eligible orders
-Product Reviews	Ratings and reviews for verified purchases
-User Profile	Update personal details and manage delivery addresses
-🛠️ Admin Dashboard
-Feature	Description
-Dashboard Analytics	Overview of revenue, orders, customers, and products
-Product Management	Create, update, view, and deactivate products
-Category Management	Organize products into categories
-Order Management	View and update order statuses
-User Management	Manage customers, account status, and roles
-Inventory Management	Monitor stock and low-stock products
-Coupon Management	Create and manage discount coupons
-Review Moderation	Manage and moderate customer reviews
-Role-Based Access	Protected administrative functionality
-🧰 Tech Stack
-Frontend
+## 🌐 Live Application
+
+**Experience BUY-BEE:** [https://buy-bee-bice.vercel.app](https://buy-bee-bice.vercel.app)
+
+| Component | Deployment URL | Platform |
+|---|---|---|
+| Frontend | [BUY-BEE Live](https://buy-bee-bice.vercel.app) | Vercel |
+| Backend API | [REST API](https://buy-bee-1.onrender.com) | Render |
+| API Health | [Health Check](https://buy-bee-1.onrender.com/api/health) | Render |
+| Database | [Supabase](https://supabase.com/) | Supabase PostgreSQL |
+
+> **Note:** The backend is hosted on Render and may take a short time to respond after periods of inactivity.
+
+---
+
+## 📌 Overview
+
+**BUY-BEE** is a full-stack e-commerce web application built to provide a modern, responsive, and user-friendly online shopping experience focused on technology products.
+
+The platform provides separate experiences for customers and administrators, combining product discovery, shopping functionality, order management, and administrative operations in one application.
+
+### User Roles
+
+**👤 Customer**
+- Browse and discover technology products.
+- Search, filter, and sort products.
+- Manage shopping carts and wishlists.
+- Place and track orders.
+- Apply discount coupons.
+- Submit product reviews.
+- Manage profiles and delivery addresses.
+
+**🛠️ Administrator**
+- Manage products and categories.
+- Monitor orders and inventory.
+- Manage customers and user roles.
+- Create and manage discount coupons.
+- Moderate customer reviews.
+- Monitor business analytics through an admin dashboard.
+
+---
+
+## ✨ Key Features
+
+### 👤 Customer Features
+
+| Feature | Description |
+|---|---|
+| Authentication | Registration, login, logout, and JWT authentication |
+| Password Management | Forgot, reset, and change password |
+| Product Discovery | Search, filtering, sorting, and pagination |
+| Product Details | Product images, specifications, and related products |
+| Shopping Cart | Add, remove, and update product quantities |
+| Wishlist | Save favorite products and move them to the cart |
+| Checkout | Multi-step checkout with address and order summary |
+| Coupons | Apply and validate discount coupons |
+| Order Management | Order history, details, and tracking timeline |
+| Order Cancellation | Cancel eligible orders |
+| Product Reviews | Ratings and reviews for verified purchases |
+| User Profile | Manage personal information and delivery addresses |
+
+### 🛠️ Admin Dashboard
+
+| Feature | Description |
+|---|---|
+| Dashboard Analytics | Overview of revenue, orders, customers, and products |
+| Product Management | Create, update, view, and deactivate products |
+| Category Management | Organize products into categories |
+| Order Management | View and update order statuses |
+| User Management | Manage customers, account status, and roles |
+| Inventory Management | Monitor stock and low-stock products |
+| Coupon Management | Create and manage discount coupons |
+| Review Moderation | Manage customer reviews |
+| Role-Based Access | Secure administrative functionality |
+
+---
+
+## 🧰 Technology Stack
+
+### Frontend
 - React 19
 - Vite
 - React Router
@@ -81,31 +114,40 @@ Frontend
 - Axios
 - Recharts
 - React Hot Toast
-Backend
+
+### Backend
 - Node.js
 - Express.js
-- REST API Architecture
-Database
+- RESTful API Architecture
+
+### Database
 - Supabase
 - PostgreSQL
 - SQL Migrations
-Authentication & Security
+
+### Authentication & Security
 - JSON Web Tokens (JWT)
 - bcrypt
 - Helmet
 - CORS
 - Rate Limiting
 - express-validator
-Development Tools
-- Git
-- GitHub
+
+### Development Tools
+- Git & GitHub
 - npm
-- VS Code
-🏗️ Architecture
+- Visual Studio Code
+
+---
+
+## 🏗️ System Architecture
+
+BUY-BEE follows a client-server architecture where the React frontend communicates with the Express backend through REST APIs.
+
 ```mermaid
 flowchart TD
-    A[Customer / Admin] --> B[React Frontend]
-    B --> C[Axios]
+    A[Customer / Administrator] --> B[React Frontend]
+    B --> C[Axios HTTP Client]
     C --> D[Express REST API]
 
     D --> E[Routes]
@@ -115,27 +157,42 @@ flowchart TD
 
     H --> I[Supabase Client]
     I --> J[(Supabase PostgreSQL)]
+
+    style A fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    style B fill:#d1fae5,stroke:#059669,color:#065f46
+    style D fill:#fef3c7,stroke:#d97706,color:#92400e
+    style J fill:#ede9fe,stroke:#7c3aed,color:#5b21b6
 ```
-The frontend communicates with the backend through REST APIs.
 
-The backend handles:
-- Authentication and authorization
-- Request validation
-- Business logic
-- Database operations
-- Security middleware
-- Error handling
-Sensitive database credentials and the Supabase service role key are handled exclusively on the server side.
-📸 Screenshots
-Add actual screenshots of your application here to showcase the user interface and functionality.
+### Architecture Responsibilities
 
-Home Page	Product Listing
-	
-Product Details	Shopping Cart
-	
-Checkout	Admin Dashboard
-	
-📁 Project Structure
+**Frontend**
+- User interface and navigation.
+- Product browsing and shopping experience.
+- API communication.
+- Customer and admin interfaces.
+
+**Backend**
+- Authentication and authorization.
+- Request validation.
+- Business logic.
+- Database operations.
+- Security middleware.
+- Centralized error handling.
+
+**Database**
+- Persistent application data.
+- User and product records.
+- Orders and related information.
+- Database constraints and security policies.
+
+Sensitive database credentials and the Supabase service role key are maintained exclusively on the server side.
+
+---
+
+## 📁 Project Structure
+
+```text
 BUY-BEE/
 │
 ├── client/                         # React frontend
@@ -152,7 +209,7 @@ BUY-BEE/
 │   ├── .env.example
 │   └── package.json
 │
-├── server/                          # Express backend
+├── server/                         # Express backend
 │   ├── scripts/
 │   ├── src/
 │   │   ├── config/
@@ -173,36 +230,77 @@ BUY-BEE/
 ├── package.json
 ├── package-lock.json
 └── README.md
-⚙️ Getting Started
-Prerequisites
+```
+
+---
+
+## ⚙️ Getting Started
+
+Follow these instructions to run BUY-BEE locally.
+
+### Prerequisites
+
 Make sure you have installed:
-- Node.js 20+
+
+- [Node.js 20+](https://nodejs.org/)
 - npm
-- Git
-- A Supabase account
-- VS Code or another code editor
-1. Clone the Repository
+- [Git](https://git-scm.com/)
+- [Supabase Account](https://supabase.com/)
+- Visual Studio Code or another code editor.
+
+### 1. Clone the Repository
+
+```bash
 git clone https://github.com/Naveen25-As/BUY-BEE.git
+
 cd BUY-BEE
-2. Install Dependencies
+```
+
+### 2. Install Dependencies
+
+Install the root, frontend, and backend dependencies.
+
+```bash
 npm install
+
 npm install --prefix server
+
 npm install --prefix client
-3. Configure Supabase
-1. Create a new Supabase project.
+```
+
+### 3. Configure Supabase
+
+1. Create a new project in Supabase.
 2. Open the Supabase SQL Editor.
 3. Execute the migration files in the correct order.
+
+```text
 server/supabase/migrations/
+│
 ├── 0001_initial_schema.sql
 ├── 0002_functions.sql
 └── 0003_security.sql
-Refer to SUPABASE_SETUP.md for additional database configuration instructions.
-4. Configure Environment Variables
+```
+
+Refer to [SUPABASE_SETUP.md](SUPABASE_SETUP.md) for additional database configuration instructions.
+
+### 4. Configure Environment Variables
+
 Create the backend environment file:
+
+```powershell
 copy server\.env.example server\.env
+```
+
 Create the frontend environment file:
+
+```powershell
 copy client\.env.example client\.env
-Backend – server/.env
+```
+
+**Backend — `server/.env`**
+
+```env
 PORT=5000
 NODE_ENV=development
 
@@ -219,134 +317,252 @@ SMTP_PORT=587
 SMTP_USER=YOUR_EMAIL
 SMTP_PASS=YOUR_EMAIL_APP_PASSWORD
 EMAIL_FROM=noreply@buybee.com
-Frontend – client/.env
-VITE_API_URL=http://localhost:5000/api
-⚠️ Never commit actual environment files, database credentials, service role keys, SMTP passwords, or JWT secrets to GitHub.
+```
 
-5. Seed the Database
-Run the database seed command:
+**Frontend — `client/.env`**
+
+```env
+VITE_API_URL=http://localhost:5000/api
+```
+
+> ⚠️ **Security Warning:** Never commit actual `.env` files, Supabase service role keys, JWT secrets, SMTP passwords, or other sensitive credentials to GitHub.
+
+### 5. Seed the Database
+
+Run the database seed command from the project root:
+
+```bash
 npm run seed
-This script initializes the application with the required seed data.
+```
+
+This initializes the application with the required seed data.
 
 Use development accounts only for local testing.
-6. Run the Application
-Start both frontend and backend:
-npm run dev
-Alternatively, start them separately.
 
-Backend
+### 6. Start the Application
+
+Run both frontend and backend:
+
+```bash
+npm run dev
+```
+
+Alternatively, run them separately.
+
+**Backend**
+
+```bash
 npm run dev:server
-Frontend
+```
+
+**Frontend**
+
+```bash
 npm run dev:client
-🌐 Local Development URLs
-Service	URL
-Frontend	http://localhost:5173
-Backend	http://localhost:5000
-API Base URL	http://localhost:5000/api
-🔌 API Modules
-The backend exposes RESTful API endpoints.
-Module	Endpoint	Description
-Authentication	/api/auth	Registration, login, and password management
-Products	/api/products	Product browsing and management
-Categories	/api/categories	Category operations
-Cart	/api/cart	Shopping cart functionality
-Wishlist	/api/wishlist	Wishlist operations
-Orders	/api/orders	Order creation and tracking
-Users	/api/users	Profiles and addresses
-Reviews	/api/reviews	Product reviews and moderation
-Coupons	/api/coupons	Discount coupon operations
-Admin	/api/admin	Dashboard and administration
-Protected endpoints require authentication. Administrative endpoints require appropriate authorization.
-🔐 Security
-The application implements several backend security mechanisms:
-- Password hashing with bcrypt
-- JWT-based authentication
-- Role-based authorization
-- Protected administrative routes
-- Helmet security headers
-- CORS configuration
-- API rate limiting
-- Request validation with express-validator
-- Centralized error handling
-- Server-side Supabase credentials
-- PostgreSQL constraints and security policies
-- Separation of frontend and backend environment variables
-🚀 Deployment
-BUY-BEE is currently deployed using Vercel, Render, and Supabase. The production links are listed in the Live Deployment section above.
-Frontend – Vercel
+```
+
+---
+
+## 🌐 Local Development URLs
+
+| Service | URL |
+|---|---|
+| Frontend | http://localhost:5173 |
+| Backend | http://localhost:5000 |
+| API Base URL | http://localhost:5000/api |
+
+---
+
+## 🔌 API Documentation
+
+The backend provides RESTful API endpoints for different application modules.
+
+| Module | API Endpoint | Functionality |
+|---|---|---|
+| Authentication | `/api/auth` | Registration, login, and password management |
+| Products | `/api/products` | Product browsing and management |
+| Categories | `/api/categories` | Category operations |
+| Cart | `/api/cart` | Shopping cart operations |
+| Wishlist | `/api/wishlist` | Wishlist management |
+| Orders | `/api/orders` | Order creation and tracking |
+| Users | `/api/users` | Profiles and addresses |
+| Reviews | `/api/reviews` | Product reviews and moderation |
+| Coupons | `/api/coupons` | Discount coupon operations |
+| Admin | `/api/admin` | Dashboard and administration |
+
+**Authorization:** Protected endpoints require authentication. Administrative endpoints require appropriate authorization.
+
+---
+
+## 🔐 Security Implementation
+
+Security is an important part of BUY-BEE.
+
+The application implements:
+
+- Password hashing using bcrypt.
+- JWT-based authentication.
+- Role-based authorization.
+- Protected administrative routes.
+- Helmet security headers.
+- CORS configuration.
+- API rate limiting.
+- Request validation using express-validator.
+- Centralized error handling.
+- Server-side Supabase credentials.
+- PostgreSQL constraints and security policies.
+- Separate frontend and backend environment configurations.
+
+---
+
+## 🚀 Deployment
+
+BUY-BEE is deployed using the following hosting platforms:
+
+| Layer | Platform | Purpose |
+|---|---|---|
+| Frontend | [Vercel](https://vercel.com/) | React application hosting |
+| Backend | [Render](https://render.com/) | Express API hosting |
+| Database | [Supabase](https://supabase.com/) | PostgreSQL database |
+
+### Frontend Deployment — Vercel
+
+```text
 Root Directory: client
 Build Command: npm run build
+```
+
 Environment variable:
+
+```env
 VITE_API_URL=https://buy-bee-1.onrender.com/api
-Backend – Render
+```
+
+### Backend Deployment — Render
+
+```text
 Root Directory: server
 Start Command: npm start
 Production URL: https://buy-bee-1.onrender.com
-Configure the required backend environment variables in your hosting platform.
-Database – Supabase
+```
+
+Configure all required backend environment variables in the Render dashboard.
+
+### Database Deployment — Supabase
+
 1. Create a Supabase project.
-2. Execute the SQL migrations.
-3. Configure the backend environment variables.
+2. Execute the SQL migration files.
+3. Configure backend environment variables.
 4. Verify database connectivity.
 5. Test authentication and database operations.
-For detailed deployment instructions, refer to DEPLOYMENT.md.
-🧪 Testing
-The project includes an API test suite located at:
+
+For detailed instructions, refer to [DEPLOYMENT.md](DEPLOYMENT.md).
+
+---
+
+## 🧪 Testing
+
+The project includes an API test suite:
+
+```text
 server/tests/api.test.js
+```
+
 Run tests using the scripts configured in the backend package.
-Customer Testing Checklist
-- [ ] Registration and login
-- [ ] Product browsing and searching
-- [ ] Product filtering and sorting
-- [ ] Shopping cart operations
-- [ ] Wishlist operations
-- [ ] Coupon validation
-- [ ] Checkout and order creation
-- [ ] Order history and tracking
-- [ ] Order cancellation
-- [ ] Product reviews
-- [ ] Profile and address management
-Admin Testing Checklist
-- [ ] Admin authentication
-- [ ] Dashboard analytics
-- [ ] Product management
-- [ ] Category management
-- [ ] Order management
-- [ ] User management
-- [ ] Inventory management
-- [ ] Coupon management
-- [ ] Review moderation
-🔮 Future Enhancements
-- [ ] Razorpay / Stripe payment gateway integration
-- [ ] Automated order confirmation emails
-- [ ] Cloudinary or AWS S3 image uploads
-- [ ] Advanced product recommendations
-- [ ] Real-time order tracking
-- [ ] Google and social authentication
-- [ ] Multi-language support
-- [ ] React Native mobile application
-- [ ] Advanced business analytics
-🎯 Project Highlights
-Through BUY-BEE, the project demonstrates implementation and integration of:
-- Full-stack web application architecture
-- React frontend development
-- REST API development with Express
-- Database integration using PostgreSQL
-- JWT authentication and authorization
-- E-commerce workflows
-- CRUD operations
-- Admin dashboard development
-- Backend security practices
-- Environment-based configuration
-- Application deployment workflows
-👨‍💻 Developer
-Naveen Asundi
-BCA – Artificial Intelligence
-Software Development | Full-Stack Development
-- GitHub: Naveen25-As
-- Project Repository: BUY-BEE
+
+### Customer Testing Checklist
+
+- [ ] User registration and login.
+- [ ] Product browsing and searching.
+- [ ] Product filtering and sorting.
+- [ ] Shopping cart operations.
+- [ ] Wishlist operations.
+- [ ] Coupon validation.
+- [ ] Checkout and order creation.
+- [ ] Order history and tracking.
+- [ ] Order cancellation.
+- [ ] Product reviews.
+- [ ] Profile and address management.
+
+### Admin Testing Checklist
+
+- [ ] Admin authentication.
+- [ ] Dashboard analytics.
+- [ ] Product management.
+- [ ] Category management.
+- [ ] Order management.
+- [ ] User management.
+- [ ] Inventory management.
+- [ ] Coupon management.
+- [ ] Review moderation.
+
+---
+
+## 🔮 Future Enhancements
+
+The following features are planned for future development:
+
+- [ ] Razorpay / Stripe payment gateway integration.
+- [ ] Automated order confirmation emails.
+- [ ] Cloudinary or AWS S3 image uploads.
+- [ ] Advanced product recommendation system.
+- [ ] Real-time order tracking.
+- [ ] Google and social authentication.
+- [ ] Multi-language support.
+- [ ] React Native mobile application.
+- [ ] Advanced business analytics.
+
+---
+
+## 🎯 Project Highlights
+
+BUY-BEE demonstrates practical implementation of:
+
+- Full-stack web application development.
+- React-based frontend architecture.
+- RESTful API development using Express.js.
+- PostgreSQL database integration.
+- JWT authentication and authorization.
+- E-commerce workflows and business logic.
+- CRUD operations.
+- Admin dashboard development.
+- Backend security implementation.
+- Environment-based configuration.
+- Cloud deployment and application hosting.
+
+---
+
+## 👨‍💻 Developer
+
 <p align="center">
-  <strong>BUY-BEE — Your Smart Shopping Destination 🛒</strong>
-  <br/>
-  Built with React, Node.js, Express.js & Supabase PostgreSQL
+  <img src="https://img.shields.io/badge/Developed_by-Naveen_Asundi-2563EB?style=for-the-badge" />
+</p>
+
+### Naveen Asundi
+
+**BCA — Artificial Intelligence**
+
+Software Development | Full-Stack Development
+
+- GitHub: [@Naveen25-As](https://github.com/Naveen25-As)
+- Project: [BUY-BEE Repository](https://github.com/Naveen25-As/BUY-BEE)
+
+---
+
+<p align="center">
+  <h3 align="center">🛒 BUY-BEE</h3>
+  <p align="center">
+    Your Smart Shopping Destination.
+    <br />
+    Built with React, Node.js, Express.js & Supabase PostgreSQL.
+  </p>
+  <p align="center">
+    <a href="https://buy-bee-bice.vercel.app">Explore BUY-BEE</a>
+    ·
+    <a href="https://github.com/Naveen25-As/BUY-BEE">View Source Code</a>
+  </p>
+</p>
+
+<p align="center">
+  ⭐ If you find this project interesting, consider giving it a star!
 </p>
